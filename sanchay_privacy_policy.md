@@ -1,13 +1,13 @@
 # Sanchay privacy policy
 
-*Applies to the Android app Sanchay (संचय), package name `io.github.asnr1010.sanchay`.*  
+*Applies to the Android app Sanchay (संचय), package name `com.sanchay.budget`.*  
 *Effective 15 December 2026.*
 
 > **The short version:** everything you enter in Sanchay stays on your phone. The app has no internet permission, no account, no ads, no analytics and no third-party code that collects anything. The developer never receives your data.
 
 ## Who is responsible
 
-Sanchay is made by Ankit Singh, an individual developer in Bengaluru, India. You can contact me at [[[YOUR EMAIL]]](mailto:[[YOUR EMAIL]]).
+Sanchay is made by Ankit Singh, an individual developer in Bengaluru, India. You can contact me at [[[ankit.singh.dev001@gmail.com]]](mailto:[[ankit.singh.dev001@gmail.com]]).
 
 ## What information Sanchay handles
 
@@ -49,4 +49,4 @@ If the app ever changes in a way that affects your privacy, I will update this p
 
 ## Contact
 
-Questions about this policy: [[[YOUR EMAIL]]](mailto:[[YOUR EMAIL]]).
+Questions about this policy: [[[ankit.singh.dev001@gmail.com]]](mailto:[[ankit.singh.dev001@gmail.com]]).
