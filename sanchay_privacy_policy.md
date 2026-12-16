@@ -49,4 +49,4 @@ If the app ever changes in a way that affects your privacy, I will update this p
 
 ## Contact
 
-Questions about this policy: [Link](mailto:[ankit.singh.dev001@gmail.com]).
+Questions about this policy: [Link](ankit.singh.dev001@gmail.com).
