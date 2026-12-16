@@ -7,7 +7,7 @@
 
 ## Who is responsible
 
-Sanchay is made by Ankit Singh, an individual developer in India. You can contact me at [[[Link]]](mailto:[[ankit.singh.dev001@gmail.com]]).
+Sanchay is made by Ankit Singh, an individual developer in India. You can contact me at [Link](mailto:[[ankit.singh.dev001@gmail.com]]).
 
 ## What information Sanchay handles
 
